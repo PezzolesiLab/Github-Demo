@@ -17,6 +17,16 @@
 - Document and reproduce analyses.
 - Share code and pipelines with the lab.
 
+| Without Git | With Git |
+|---|---|
+| `analysis.R` | `analysis.R` |
+| `analysis_v1.R` | Initial commit |
+| `analysis_v2.R` | Add quality control filters |
+| `analysis_final.R` | Update covariates |
+| `analysis_final_v2.R` | Fix regression model |
+| `analysis_actual_final.R` | Update plots |
+| `analysis_actual_final_FIXED.R` | Correct figure labels |
+
 ### Git vs. GitHub
 
 **Git**
