@@ -20,7 +20,6 @@
 | Without Git | With Git |
 |---|---|
 | `analysis.R` | `analysis.R` |
-| `analysis_v1.R` | Initial commit |
 | `analysis_v2.R` | Add quality control filters |
 | `analysis_final.R` | Update covariates |
 | `analysis_final_v2.R` | Fix regression model |
