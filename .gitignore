@@ -1,0 +1,112 @@
+# Research data directories
+data/
+
+# Sequencing reads and alignments
+*.fastq
+*.fastq.*
+*.fq
+*.fq.*
+*.fasta
+*.fasta.*
+*.fa
+*.fa.*
+*.fna
+*.fna.*
+*.fai
+*.dict
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+*.sra
+
+# Variants and indexes
+*.vcf
+*.vcf.*
+*.bcf
+*.bcf.*
+*.gvcf
+*.gvcf.*
+*.tbi
+*.csi
+
+# Genotypes, imputation and phasing
+*.bed
+*.bim
+*.fam
+*.ped
+*.map
+*.pgen
+*.pvar
+*.pvar.*
+*.psam
+*.bgen
+*.bgi
+*.gen
+*.gen.*
+*.sample
+*.haps
+*.haps.*
+*.dosage
+*.raw
+*.impute
+*.impute.*
+*.m3vcf*
+*.msav
+*.sav
+
+# Genomic intervals, signal and graph data
+*.bed.*
+*.bedgraph*
+*.bigWig
+*.bigwig
+*.bw
+*.bigBed
+*.bb
+*.wig*
+*.gfa*
+*.vg
+*.gbz
+*.gbwt
+*.xg
+*.gam
+*.gaf
+
+# Expression, matrices and serialized data
+*.h5
+*.hdf5
+*.h5ad
+*.loom
+*.mtx*
+*.rds
+*.RDS
+*.RData
+*.rda
+*.parquet
+*.npy
+*.npz
+
+# Analysis outputs
+results/
+output/
+logs/
+*.out
+*.err
+
+# R and Python
+.Rhistory
+.Rproj.user/
+__pycache__/
+.venv/
+
+# Workflow intermediates
+work/
+.nextflow/
+.snakemake/
+tmp/
+
+# Credentials
+.env
+secrets/
+*.pem
